@@ -1,0 +1,14 @@
+{
+  "name": "gold-bot/php",
+  "require": {
+    "php": ">=8.1",
+    "guzzlehttp/guzzle": "^7.8",
+    "symfony/yaml": "^6.4",
+    "telegram-bot/api": "^2.5"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  }
+}
