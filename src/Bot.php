@@ -53,7 +53,7 @@ class Bot
 
     public function run(): void
     {
-        $this->signalService->message("Bot started");
+//        $this->signalService->message("Bot started");
         foreach ($this->config['assets'] as $asset) {
             echo "Проверка {$asset['name']}... ";
 

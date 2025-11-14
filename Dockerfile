@@ -21,4 +21,4 @@ WORKDIR /var/www
 #RUN composer install --no-dev --optimize-autoloader
 
 # Запуск бота
-CMD ["php", "bot.php"]
+CMD ["php", "index.php"]
